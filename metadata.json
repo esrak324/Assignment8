@@ -1,0 +1,6 @@
+{
+  "name": "BookNook – A Small Online Library",
+  "description": "A minimalist online library for discovering, borrowing, and curating books with Better Auth, Express.js, and MongoDB.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
